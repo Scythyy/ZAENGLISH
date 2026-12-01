@@ -7,55 +7,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#ece8e1;
-  --surface:#f7f5f0;
-  --ink:#141b29;
-  --muted:#4b5565;
-  --line:#d5cfc3;
-  --accent:#0f5257;
-  --accent-ink:#f8fafc;
-  --gold:#d97706;
-  --teal:#0f5257;
-  --bubble:#e1dbd0;
-  --hero-bg:#0b132b;
-  --hero-surface:#1c2541;
-  --hero-ink:#f8fafc;
-  --hero-muted:#cbd5e1;
-  --hero-gold:#f59e0b;
-  color-scheme:light;
-  box-sizing:border-box;
-  padding-top:env(safe-area-inset-top,0px);
-  padding-bottom:env(safe-area-inset-bottom,0px)
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#0b1120;
-    --surface:#131c31;
-    --ink:#f1f5f9;
-    --muted:#94a3b8;
-    --line:#25324b;
-    --accent:#2dd4bf;
-    --accent-ink:#09151e;
-    --gold:#fbbf24;
-    --teal:#2dd4bf;
-    --bubble:#1c2742;
-    color-scheme:dark
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0b1120;
-  --surface:#131c31;
-  --ink:#f1f5f9;
-  --muted:#94a3b8;
-  --line:#25324b;
-  --accent:#2dd4bf;
-  --accent-ink:#09151e;
-  --gold:#fbbf24;
-  --teal:#2dd4bf;
-  --bubble:#1c2742;
-  color-scheme:dark
-}
+:root{--bg:#ece8e1;--surface:#f7f5f0;--ink:#141b29;--muted:#4b5565;--line:#d5cfc3;--accent:#0f5257;--accent-ink:#f8fafc;--gold:#d97706;--teal:#0f5257;--bubble:#e1dbd0;--hero-bg:#0b132b;--hero-surface:#1c2541;--hero-ink:#f8fafc;--hero-muted:#cbd5e1;--hero-gold:#f59e0b;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1120;--surface:#131c31;--ink:#f1f5f9;--muted:#94a3b8;--line:#25324b;--accent:#2dd4bf;--accent-ink:#09151e;--gold:#fbbf24;--teal:#2dd4bf;--bubble:#1c2742;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1120;--surface:#131c31;--ink:#f1f5f9;--muted:#94a3b8;--line:#25324b;--accent:#2dd4bf;--accent-ink:#09151e;--gold:#fbbf24;--teal:#2dd4bf;--bubble:#1c2742;color-scheme:dark}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:inherit}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 Figtree,system-ui,sans-serif}
@@ -66,27 +20,16 @@ a{color:inherit}
 section{padding:4.5rem 0}
 h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;margin-bottom:.6rem}
 .lead{color:var(--muted);max-width:56ch;margin:0 0 2rem}
-
-/* dark executive hero band */
-.hero-band{
-  background:radial-gradient(circle at 85% 20%,rgba(245,158,11,.16),transparent 45%),
-             radial-gradient(circle at 15% 85%,rgba(20,184,166,.18),transparent 50%),
-             var(--hero-bg);
-  color:var(--hero-ink);
-  border-bottom:1px solid rgba(255,255,255,.08)
-}
+.hero-band{background:radial-gradient(circle at 85% 20%,rgba(245,158,11,.16),transparent 45%),radial-gradient(circle at 15% 85%,rgba(20,184,166,.18),transparent 50%),var(--hero-bg);color:var(--hero-ink);border-bottom:1px solid rgba(255,255,255,.08)}
 nav{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0}
 nav b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.2rem;letter-spacing:-.01em;display:flex;align-items:center;gap:.5rem}
 nav b::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--hero-gold)}
 nav a{margin-left:1.3rem;text-decoration:none;font-weight:500;color:var(--hero-muted);transition:color .15s}
 nav a:hover{color:var(--hero-gold)}
-
 .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:600;padding:.85rem 1.45rem;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:600;transition:transform .15s ease,opacity .15s ease}
 .btn:hover{opacity:.93;transform:translateY(-1px)}
 .hero-band .btn{background:var(--hero-gold);color:#0b132b;font-weight:700}
 .hero-band .btn.ghost{background:rgba(255,255,255,.06);color:var(--hero-ink);border:1.5px solid rgba(255,255,255,.25)}
-
-/* hero */
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding:3rem 0 4.5rem}
 .hero h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:800;letter-spacing:-.02em}
 .hero p{color:var(--hero-muted);font-size:1.15rem;max-width:44ch;margin:1.2rem 0 1.9rem}
@@ -99,50 +42,49 @@ nav a:hover{color:var(--hero-gold)}
 .msg:nth-child(1){animation-delay:.2s}.msg:nth-child(2){animation-delay:1s}.msg:nth-child(3){animation-delay:1.8s}.msg:nth-child(4){animation-delay:2.6s}
 @keyframes pop{to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.msg{animation:none;opacity:1;transform:none}html{scroll-behavior:auto}}
-
-/* about */
 .about{display:grid;grid-template-columns:200px 1fr;gap:2.5rem;align-items:start}
 .photo{position:relative;overflow:hidden;aspect-ratio:1;border-radius:50% 50% 50% 8%;background:var(--hero-bg);border:3px solid var(--gold);display:grid;place-items:center;font:800 3.2rem "Bricolage Grotesque",sans-serif;color:var(--hero-gold)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .facts{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;padding:0;list-style:none}
 .facts li{background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:.35rem .95rem;font-weight:600;font-size:.92rem;color:var(--teal)}
-
-/* how I teach */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
-.card{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:1.1rem;padding:1.5rem}
+.card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:1.1rem;padding:1.5rem}
 .card h3{font-size:1.25rem;margin-bottom:.5rem}
 .card p{margin:0;color:var(--muted)}
-
-/* sample lesson */
+.num{display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--accent);color:var(--accent-ink);font:800 1.1rem "Bricolage Grotesque",sans-serif;margin-bottom:.8rem}
+.card.feat{border-top-color:var(--gold);box-shadow:0 8px 24px rgba(0,0,0,.1)}
+.tag{align-self:flex-start;background:var(--gold);color:#0b132b;font-size:.72rem;font-weight:700;border-radius:999px;padding:.15rem .7rem;margin-bottom:.6rem;text-transform:uppercase;letter-spacing:.04em}
+.price{font:800 2.4rem "Bricolage Grotesque",sans-serif;margin:.4rem 0 0}
+.card p.per{font-size:.92rem;margin-bottom:1rem}
+.card ul{padding-left:1.1rem;margin:0 0 1.4rem;color:var(--muted)}
+.card li{margin-bottom:.35rem}
+.card .btn{margin-top:auto;align-self:flex-start;padding:.65rem 1.2rem}
 .demo{background:var(--surface);border:1px solid var(--line);border-radius:1.4rem;padding:1.6rem}
 .tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
 .tabs button{font:inherit;font-weight:600;padding:.5rem 1.05rem;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
 .tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 .demo h3{font-size:1.5rem;margin-bottom:1rem}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.5rem}
-.cols h4{margin:0 0 .5rem;font-size:1rem;color:var(--gold);text-transform:uppercase;letter-spacing:.03em;font-size:.88rem}
+.cols h4{margin:0 0 .5rem;color:var(--gold);text-transform:uppercase;letter-spacing:.03em;font-size:.88rem}
 .cols ul{margin:0;padding-left:1.1rem}
 .cols li{margin-bottom:.4rem}
 .spin{margin-top:1.4rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
 #q{font-weight:600;flex:1 1 260px;background:var(--bubble);border-radius:1rem;padding:.9rem 1.1rem;min-height:3.4rem}
-
-/* proof */
 blockquote{margin:0;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:1.1rem;padding:1.5rem}
 blockquote p{margin:0 0 .8rem}
 blockquote cite{font-style:normal;color:var(--muted);font-size:.95rem;font-weight:600}
-
-/* contact */
 .cta{background:radial-gradient(circle at 90% 15%,rgba(245,158,11,.2),transparent 45%),linear-gradient(135deg,#0b132b 0%,#133c46 100%);color:#f8fafc;border-radius:1.6rem;padding:3.2rem 2rem;text-align:center}
 .cta p{max-width:46ch;margin:.8rem auto 1.6rem;opacity:.9}
 .cta-actions{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap}
 .cta .btn{background:var(--hero-gold);color:#0b132b;font-weight:700}
-.cta .btn.ghost{background:rgba(255,255,255,.08);color:#ffffff;border:1.5px solid rgba(255,255,255,.35)}
+.cta .btn.ghost{background:rgba(255,255,255,.08);color:#fff;border:1.5px solid rgba(255,255,255,.35)}
 .cta .email-text{margin-top:1rem;font-size:.92rem;opacity:.85}
-.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 form.demo{display:grid;gap:1rem;max-width:560px}
 form.demo label{display:grid;gap:.35rem;font-weight:600}
 form.demo input,form.demo textarea{font:inherit;font-weight:400;padding:.75rem .95rem;border:1.5px solid var(--line);border-radius:.8rem;background:var(--bg);color:var(--ink)}
 form.demo .btn{justify-self:start}
-.note{margin:0;color:var(--muted);font-size:.9rem}
+.note{margin:1.4rem 0 0;color:var(--muted);font-size:.9rem}
+form.demo .note{margin:0}
 footer{text-align:center;color:var(--muted);padding:2rem 0 3rem;font-size:.95rem}
 @media (max-width:760px){.hero,.about{grid-template-columns:1fr}.photo{width:140px}nav a{margin-left:.8rem}section{padding:3rem 0}}
 </style>
@@ -151,8 +93,7 @@ footer{text-align:center;color:var(--muted);padding:2rem 0 3rem;font-size:.95rem
 
 <div class="hero-band">
 <div class="wrap">
-<nav><b>Fluent at Work</b><div><a href="#teaching">Teaching</a><a href="#lesson">Try a lesson</a><a href="#kind-words">Reviews</a><a href="#book">Book</a></div></nav>
-
+<nav><b>Fluent at Work</b><div><a href="#teaching">Teaching</a><a href="#pricing">Pricing</a><a href="#kind-words">Reviews</a><a href="#book">Book</a></div></nav>
 <header class="hero">
 <div>
 <h1>Business English you’ll actually use on Monday.</h1>
@@ -200,70 +141,10 @@ footer{text-align:center;color:var(--muted);padding:2rem 0 3rem;font-size:.95rem
 </div>
 </section>
 
-<section id="lesson">
-<h2>Try a sample lesson</h2>
-<p class="lead">Pick a scenario. This is the kind of material I prepare for my students.</p>
-<div class="demo">
-<div class="tabs" role="tablist" id="tabs"></div>
-<div id="panel" role="tabpanel" aria-live="polite"></div>
-</div>
-</section>
-
-<section id="kind-words">
-<h2>Kind words</h2>
-<p class="lead">What my students say about learning with me.</p>
-<div class="grid" id="reviews"></div>
-<p id="no-reviews" class="lead" hidden>Reviews from my students are coming soon.</p>
-</section>
-
-<section id="review">
-<h2>Worked with me? Leave a review</h2>
-<p class="lead">Your words help future students choose with confidence. It takes two minutes.</p>
-<form class="demo" id="rf">
-<label>Your name<input name="n" required autocomplete="name"></label>
-<label>Job title and company<input name="p" placeholder="e.g. Project Manager, Siemens"></label>
-<label>Your review<textarea name="r" rows="4" required></textarea></label>
-<button class="btn" type="submit">Send my review</button>
-<p class="note">This opens an email to Zakaria that you can edit before sending. Your review is published only with your permission.</p>
-</form>
-</section>
-
-<section id="book">
-<div class="cta">
-<h2>Let’s talk about your goals.</h2>
-<p>Your first 30-minute lesson is free. Tell me what you need English for and we’ll plan it together.</p>
-<div class="cta-actions">
-<a class="btn" href="mailto:med.zakaria.athmani@gmail.com?subject=Business%20English%20Trial%20Lesson&body=Hi%20Zakaria%2C%0A%0AI%E2%80%99d%20love%20to%20book%20a%20free%2030-minute%20trial%20lesson.%20Here%E2%80%99s%20a%20bit%20about%20my%20role%20and%20goals%3A%0A">Email me</a>
-<button class="btn ghost" type="button" id="copy-email">Copy email address</button>
-</div>
-<div class="email-text">med.zakaria.athmani@gmail.com</div>
-</div>
-</section>
-<footer>© 2026 Fluent at Work · Zakaria Athmani · Online lessons</footer>
-</div>
-
-<script>
-var L={
-"Small talk":{t:"Breaking the ice with a new client",w:["What’s your go-to conversation starter at a conference?","Tell me about a time small talk led to a deal."],p:["How was your trip in?","That’s a great point, by the way.","Speaking of which…","I’d love to hear more about…"],r:"You meet a client for the first time at a dinner. Keep the chat going for two minutes, no work talk!",q:["What’s the most unusual thing you’ve had for lunch with a client?","If your office had a mascot, what would it be?","What’s a topic you could talk about for an hour?"]},
-"Meetings":{t:"Running and joining meetings",w:["What makes a meeting a waste of time?","Do you prefer to speak first or last?"],p:["Let’s kick things off.","Could I jump in here?","Just to clarify…","Let’s park that for now."],r:"You lead a team meeting. Two colleagues keep interrupting. Keep control politely.",q:["Which meeting would you cancel forever?","How would you stop someone who talks too much?","What’s your best tip for a great agenda?"]},
-"Negotiation":{t:"Getting to a win-win deal",w:["What’s the best deal you’ve ever made?","Do you enjoy negotiating? Why or why not?"],p:["Would you be open to…?","We could meet you halfway.","If we agree to X, could you…?","That’s a bit beyond our budget."],r:"You are a supplier asking for a 10% price rise. Your partner wants a discount. Find a compromise.",q:["What would you never compromise on?","How do you say no without losing a client?","Is silence a good negotiation tool?"]},
-"Emails":{t:"Writing emails people answer",w:["How many emails do you write a day?","What makes an email annoying?"],p:["I’m writing to follow up on…","Please find attached…","Could you let me know by Friday?","Looking forward to your reply."],r:"Rewrite this rude email in a friendly but firm tone: “You still haven’t sent the report. Send it now.”",q:["What’s the funniest email mistake you’ve seen?","Reply All: hero or villain?","How do you end an email when you’re annoyed?"]}
-};
-var tabs=document.getElementById("tabs"),panel=document.getElementById("panel"),names=Object.keys(L);
-function show(n){
-var d=L[n];
-[].forEach.call(tabs.children,function(b){b.setAttribute("aria-selected",b.textContent===n)});
-panel.innerHTML='<h3>'+d.t+'</h3><div class="cols"><div><h4>Warm-up questions</h4><ul>'+d.w.map(function(x){return"<li>"+x+"</li>"}).join("")+'</ul></div><div><h4>Useful phrases</h4><ul>'+d.p.map(function(x){return"<li>"+x+"</li>"}).join("")+'</ul></div><div><h4>Role-play</h4><p style="margin:0">'+d.r+'</p></div></div><div class="spin"><div id="q">Press the button for a conversation question.</div><button class="btn" id="go">Surprise me</button></div>';
-var i=-1;document.getElementById("go").onclick=function(){i=(i+1)%d.q.length;document.getElementById("q").textContent=d.q[i]};
-}
-names.forEach(function(n){var b=document.createElement("button");b.setAttribute("role","tab");b.textContent=n;b.onclick=function(){show(n)};tabs.appendChild(b)});
-show(names[0]);
-var REVIEWS=[/* add reviews like: {n:"Name",p:"Job title, Company",t:"Review text"} */];
-var rv=document.getElementById("reviews");
-REVIEWS.forEach(function(x){var b=document.createElement("blockquote"),p=document.createElement("p"),c=document.createElement("cite");p.textContent="“"+x.t+"”";c.textContent=x.n+(x.p?", "+x.p:"");b.appendChild(p);b.appendChild(c);rv.appendChild(b)});
-if(!REVIEWS.length){document.getElementById("no-reviews").hidden=false}
-document.getElementById("rf").onsubmit=function(e){e.preventDefault();var f=e.target,body="Name: "+f.n.value+"\nJob title and company: "+f.p.value+"\n\nReview:\n"+f.r.value+"\n\nI agree that Zakaria may publish my review and name on his website.";location.href="mailto:med.zakaria.athmani@gmail.com?subject="+encodeURIComponent("Review for Fluent at Work")+"&body="+encodeURIComponent(body)};
-document.getElementById("copy-email").onclick=function(){var btn=this;navigator.clipboard.writeText("med.zakaria.athmani@gmail.com").then(function(){btn.textContent="Copied!";setTimeout(function(){btn.textContent="Copy email address"},2000)})};
-</script>
-</body>
-</html>
+<section id="how">
+<h2>How to get started</h2>
+<p class="lead">From your first message to your first real conversation in three simple steps.</p>
+<div class="grid">
+<div class="card"><span class="num">1</span><h3>Free trial lesson</h3><p>A relaxed 30 minutes, no pressure. We talk about your job and try a real scenario, so you can feel my teaching style.</p></div>
+<div class="card"><span class="num">2</span><h3>Quick needs check</h3><p>We look at your level, your goals and the situations you face at work: meetings, calls, presentations or emails.</p></div>
+<div class="card"><span class="num">3</span><h3>Your personalised plan</h3><p>You get a clear
