@@ -147,4 +147,92 @@ footer{text-align:center;color:var(--muted);padding:2rem 0 3rem;font-size:.95rem
 <div class="grid">
 <div class="card"><span class="num">1</span><h3>Free trial lesson</h3><p>A relaxed 30 minutes, no pressure. We talk about your job and try a real scenario, so you can feel my teaching style.</p></div>
 <div class="card"><span class="num">2</span><h3>Quick needs check</h3><p>We look at your level, your goals and the situations you face at work: meetings, calls, presentations or emails.</p></div>
-<div class="card"><span class="num">3</span><h3>Your personalised plan</h3><p>You get a clear
+<div class="card"><span class="num">3</span><h3>Your personalised plan</h3><p>You get a clear plan built around your own work, with regular recaps so you can see your progress.</p></div>
+</div>
+</section>
+
+<section id="lesson">
+<h2>Try a sample lesson</h2>
+<p class="lead">Pick a scenario. This is the kind of material I prepare for my students.</p>
+<div class="demo">
+<div class="tabs" role="tablist" id="tabs"></div>
+<div id="panel" role="tabpanel" aria-live="polite"></div>
+</div>
+</section>
+
+<section id="pricing">
+<h2>Lessons &amp; packages</h2>
+<p class="lead">Every student is different, so I quote based on your goals and schedule. Your first 30-minute lesson is always free.</p>
+<div class="grid">
+<div class="card"><h3>One-to-one lessons</h3><p class="per">Tailored to your role and schedule</p>
+<ul><li>One-to-one, fully personalised</li><li>Recap with new vocabulary after each lesson</li><li>Flexible scheduling</li></ul>
+<a class="btn ghost" style="border:1.5px solid var(--line);background:transparent;color:var(--ink)" href="mailto:med.zakaria.athmani@gmail.com?subject=One-to-one%20quote">Ask for a quote</a></div>
+<div class="card feat"><span class="tag">Best value</span><h3>Lesson packages</h3><p class="per">Better value when you commit to a block</p>
+<ul><li>Everything in a single lesson</li><li>A plan built around your goals</li><li>Mid-course progress review</li></ul>
+<a class="btn" href="mailto:med.zakaria.athmani@gmail.com?subject=Package%20quote">Ask for a quote</a></div>
+<div class="card"><h3>Teams &amp; companies</h3><p class="per">For small groups of 3–6 people</p>
+<ul><li>Material built around your company’s real situations</li><li>Flexible weekly schedule</li><li>Progress summary for managers</li></ul>
+<a class="btn ghost" style="border:1.5px solid var(--line);background:transparent;color:var(--ink)" href="mailto:med.zakaria.athmani@gmail.com?subject=Team%20lessons%20quote">Ask for a quote</a></div>
+</div>
+<p class="note">Not sure which option fits? Start with the free trial and we’ll decide together.</p>
+</section>
+
+<section id="kind-words">
+<h2>Kind words</h2>
+<p class="lead">What my students say about learning with me.</p>
+<div class="grid" id="reviews"></div>
+<p id="no-reviews" class="lead" hidden>Reviews from my students are coming soon.</p>
+</section>
+
+<section id="review">
+<h2>Worked with me? Leave a review</h2>
+<p class="lead">Your words help future students choose with confidence. It takes two minutes.</p>
+<form class="demo" id="rf">
+<label>Your name<input name="n" required autocomplete="name"></label>
+<label>Job title and company<input name="p" placeholder="e.g. Project Manager, Siemens"></label>
+<label>Your review<textarea name="r" rows="4" required></textarea></label>
+<button class="btn" type="submit">Send my review</button>
+<p class="note">This opens an email to Zakaria that you can edit before sending. Your review is published only with your permission.</p>
+</form>
+</section>
+
+<section id="book">
+<div class="cta">
+<h2>Let’s talk about your goals.</h2>
+<p>Your first 30-minute lesson is free. Tell me what you need English for and we’ll plan it together.</p>
+<div class="cta-actions">
+<a class="btn" href="mailto:med.zakaria.athmani@gmail.com?subject=Business%20English%20Trial%20Lesson&body=Hi%20Zakaria%2C%0A%0AI%E2%80%99d%20love%20to%20book%20a%20free%2030-minute%20trial%20lesson.%20Here%E2%80%99s%20a%20bit%20about%20my%20role%20and%20goals%3A%0A">Email me</a>
+<button class="btn ghost" type="button" id="copy-email">Copy email address</button>
+</div>
+<div class="email-text">med.zakaria.athmani@gmail.com</div>
+</div>
+</section>
+<footer>© 2026 Fluent at Work · Zakaria Athmani · Online lessons</footer>
+</div>
+
+<script>
+var L={
+"Small talk":{t:"Breaking the ice with a new client",w:["What’s your go-to conversation starter at a conference?","Tell me about a time small talk led to a deal."],p:["How was your trip in?","That’s a great point, by the way.","Speaking of which…","I’d love to hear more about…"],r:"You meet a client for the first time at a dinner. Keep the chat going for two minutes, no work talk!",q:["What’s the most unusual thing you’ve had for lunch with a client?","If your office had a mascot, what would it be?","What’s a topic you could talk about for an hour?"]},
+"Meetings":{t:"Running and joining meetings",w:["What makes a meeting a waste of time?","Do you prefer to speak first or last?"],p:["Let’s kick things off.","Could I jump in here?","Just to clarify…","Let’s park that for now."],r:"You lead a team meeting. Two colleagues keep interrupting. Keep control politely.",q:["Which meeting would you cancel forever?","How would you stop someone who talks too much?","What’s your best tip for a great agenda?"]},
+"Negotiation":{t:"Getting to a win-win deal",w:["What’s the best deal you’ve ever made?","Do you enjoy negotiating? Why or why not?"],p:["Would you be open to…?","We could meet you halfway.","If we agree to X, could you…?","That’s a bit beyond our budget."],r:"You are a supplier asking for a 10% price rise. Your partner wants a discount. Find a compromise.",q:["What would you never compromise on?","How do you say no without losing a client?","Is silence a good negotiation tool?"]},
+"Emails":{t:"Writing emails people answer",w:["How many emails do you write a day?","What makes an email annoying?"],p:["I’m writing to follow up on…","Please find attached…","Could you let me know by Friday?","Looking forward to your reply."],r:"Rewrite this rude email in a friendly but firm tone: “You still haven’t sent the report. Send it now.”",q:["What’s the funniest email mistake you’ve seen?","Reply All: hero or villain?","How do you end an email when you’re annoyed?"]}
+};
+var tabs=document.getElementById("tabs"),panel=document.getElementById("panel"),names=Object.keys(L);
+function show(n){
+var d=L[n];
+[].forEach.call(tabs.children,function(b){b.setAttribute("aria-selected",b.textContent===n)});
+panel.innerHTML='<h3>'+d.t+'</h3><div class="cols"><div><h4>Warm-up questions</h4><ul>'+d.w.map(function(x){return"<li>"+x+"</li>"}).join("")+'</ul></div><div><h4>Useful phrases</h4><ul>'+d.p.map(function(x){return"<li>"+x+"</li>"}).join("")+'</ul></div><div><h4>Role-play</h4><p style="margin:0">'+d.r+'</p></div></div><div class="spin"><div id="q">Press the button for a conversation question.</div><button class="btn" id="go">Surprise me</button></div>';
+var i=-1;document.getElementById("go").onclick=function(){i=(i+1)%d.q.length;document.getElementById("q").textContent=d.q[i]};
+}
+names.forEach(function(n){var b=document.createElement("button");b.setAttribute("role","tab");b.textContent=n;b.onclick=function(){show(n)};tabs.appendChild(b)});
+show(names[0]);
+var REVIEWS=[/* add reviews like: {n:"Name",p:"Job title, Company",t:"Review text"} */];
+var rv=document.getElementById("reviews");
+REVIEWS.forEach(function(x){var b=document.createElement("blockquote"),p=document.createElement("p"),c=document.createElement("cite");p.textContent="“"+x.t+"”";c.textContent=x.n+(x.p?", "+x.p:"");b.appendChild(p);b.appendChild(c);rv.appendChild(b)});
+if(!REVIEWS.length){document.getElementById("no-reviews").hidden=false}
+document.getElementById("rf").onsubmit=function(e){e.preventDefault();var f=e.target,body="Name: "+f.n.value+"\nJob title and company: "+f.p.value+"\n\nReview:\n"+f.r.value+"\n\nI agree that Zakaria may publish my review and name on his website.";location.href="mailto:med.zakaria.athmani@gmail.com?subject="+encodeURIComponent("Review for Fluent at Work")+"&body="+encodeURIComponent(body)};
+document.getElementById("copy-email").onclick=function(){var btn=this;navigator.clipboard.writeText("med.zakaria.athmani@gmail.com").then(function(){btn.textContent="Copied!";setTimeout(function(){btn.textContent="Copy email address"},2000)})};
+</script>
+</body>
+</html>
+```[cite: 2]
