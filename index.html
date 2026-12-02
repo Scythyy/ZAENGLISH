@@ -191,8 +191,10 @@ footer{text-align:center;color:var(--muted);padding:2rem 0 3rem;font-size:.95rem
 <label>Your name<input name="n" required autocomplete="name"></label>
 <label>Job title and company<input name="p" placeholder="e.g. Project Manager, Siemens"></label>
 <label>Your review<textarea name="r" rows="4" required></textarea></label>
-<button class="btn" type="submit">Send my review</button>
-<p class="note">This opens an email to Zakaria that you can edit before sending. Your review is published only with your permission.</p>
+<label style="display:flex;gap:.6rem;align-items:flex-start;font-weight:400"><input type="checkbox" name="ok" required style="margin-top:.35rem;padding:0;border:0;width:auto"> I agree that my review and name may be published on Zakaria’s website.</label>
+<input type="text" name="hp" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+med.zakaria.athmani
+<p class="note" id="rs" role="status">Your review goes straight to Zakaria and is published only after he approves it.</p>
 </form>
 </section>
 
@@ -204,7 +206,7 @@ footer{text-align:center;color:var(--muted);padding:2rem 0 3rem;font-size:.95rem
 <a class="btn" href="mailto:med.zakaria.athmani@gmail.com?subject=Business%20English%20Trial%20Lesson&body=Hi%20Zakaria%2C%0A%0AI%E2%80%99d%20love%20to%20book%20a%20free%2030-minute%20trial%20lesson.%20Here%E2%80%99s%20a%20bit%20about%20my%20role%20and%20goals%3A%0A">Email me</a>
 <button class="btn ghost" type="button" id="copy-email">Copy email address</button>
 </div>
-<div class="email-text">med.zakaria.athmani@gmail.com</div>
+<div class="email-text">zakwx07@gmail.com</div>
 </div>
 </section>
 <footer>© 2026 Fluent at Work · Zakaria Athmani · Online lessons</footer>
@@ -230,7 +232,11 @@ var REVIEWS=[/* add reviews like: {n:"Name",p:"Job title, Company",t:"Review tex
 var rv=document.getElementById("reviews");
 REVIEWS.forEach(function(x){var b=document.createElement("blockquote"),p=document.createElement("p"),c=document.createElement("cite");p.textContent="“"+x.t+"”";c.textContent=x.n+(x.p?", "+x.p:"");b.appendChild(p);b.appendChild(c);rv.appendChild(b)});
 if(!REVIEWS.length){document.getElementById("no-reviews").hidden=false}
-document.getElementById("rf").onsubmit=function(e){e.preventDefault();var f=e.target,body="Name: "+f.n.value+"\nJob title and company: "+f.p.value+"\n\nReview:\n"+f.r.value+"\n\nI agree that Zakaria may publish my review and name on his website.";location.href="mailto:med.zakaria.athmani@gmail.com?subject="+encodeURIComponent("Review for Fluent at Work")+"&body="+encodeURIComponent(body)};
+  var KEY="c2afe988-3fc3-4b92-bf35-af115c13bc46";
+document.getElementById("rf").onsubmit=function(e){e.preventDefault();var f=e.target,s=document.getElementById("rs"),b=f.querySelector("button");
+if(f.hp.value){return}
+b.disabled=true;b.textContent="Sending…";
+fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({access_key:KEY,subject:"New review for Zakaria Athmani",from_name:"Website review form",name:f.n.value,position:f.p.value,review:f.r.value,consent:"Agreed to publish name and review"})}).then(function(r){return r.json()}).then(function(d){if(d.success){f.reset();b.textContent="Sent ✓";s.textContent="Thank you! Your review has been sent."}else{throw 0}}).catch(function(){b.disabled=false;b.textContent="Send my review";s.textContent="Something went wrong. Please try again or email med.zakaria.athmani@gmail.com."})};
 document.getElementById("copy-email").onclick=function(){var btn=this;navigator.clipboard.writeText("med.zakaria.athmani@gmail.com").then(function(){btn.textContent="Copied!";setTimeout(function(){btn.textContent="Copy email address"},2000)})};
 </script>
 </body>
