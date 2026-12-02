@@ -193,7 +193,7 @@ footer{text-align:center;color:var(--muted);padding:2rem 0 3rem;font-size:.95rem
 <label>Your review<textarea name="r" rows="4" required></textarea></label>
 <label style="display:flex;gap:.6rem;align-items:flex-start;font-weight:400"><input type="checkbox" name="ok" required style="margin-top:.35rem;padding:0;border:0;width:auto"> I agree that my review and name may be published on Zakaria’s website.</label>
 <input type="text" name="hp" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
-med.zakaria.athmani
+<button class="btn" type="submit">Send my review</button>
 <p class="note" id="rs" role="status">Your review goes straight to Zakaria and is published only after he approves it.</p>
 </form>
 </section>
@@ -232,7 +232,7 @@ var REVIEWS=[/* add reviews like: {n:"Name",p:"Job title, Company",t:"Review tex
 var rv=document.getElementById("reviews");
 REVIEWS.forEach(function(x){var b=document.createElement("blockquote"),p=document.createElement("p"),c=document.createElement("cite");p.textContent="“"+x.t+"”";c.textContent=x.n+(x.p?", "+x.p:"");b.appendChild(p);b.appendChild(c);rv.appendChild(b)});
 if(!REVIEWS.length){document.getElementById("no-reviews").hidden=false}
-  var KEY="c2afe988-3fc3-4b92-bf35-af115c13bc46";
+var KEY="c2afe988-3fc3-4b92-bf35-af115c13bc46";
 document.getElementById("rf").onsubmit=function(e){e.preventDefault();var f=e.target,s=document.getElementById("rs"),b=f.querySelector("button");
 if(f.hp.value){return}
 b.disabled=true;b.textContent="Sending…";
@@ -241,4 +241,4 @@ document.getElementById("copy-email").onclick=function(){var btn=this;navigator.
 </script>
 </body>
 </html>
-```[cite: 2]
+```[cite: 3]
